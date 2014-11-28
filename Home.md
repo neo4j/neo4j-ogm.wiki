@@ -18,22 +18,13 @@
       1. Mapping the Person class
       2. Collections
       3. Managing bi-directional relationships
-
-***
-
 2. **Architecture**
    1. Overview
    2. Instance states
    3. Sessions
-
-***
-
 3. **Configuration**
    1. Programmatic configuration
    2. Obtaining a SessionFactory
-
-***
-
 4. **Persistent Classes**
    1. A simple POJO example
       1. Implement a no-argument constructor
@@ -42,7 +33,6 @@
       4. Declare accessors and mutators for persistent fields (optional)
    2. Implementing inheritance
    3. Implementing equals() and hashCode()
-
 5. **Basic Mapping**
    1. Strategies
       1. Simple
@@ -58,18 +48,13 @@
       1. Entities and values
       2. Basic value types
       3. Custom value types
-
 6. **Inheritance mapping**
    1. Labels
    2. Limitations and workarounds
-
-7. Working with objects
+7. **Working with Objects**
    1. Object states
    2. Loading objects
    3. Saving objects
-
-***
-
 8. **Transactions and Concurrency**
    1. Session and Transaction scopes
    2. Unit of work
@@ -77,7 +62,6 @@
    4. Common issues
       1. Exception handling
       2. Transaction timeout
-
 9. **CQL: The Cypher Query Language**
    1. Referring to identifiers
    2. Aggregate functions
@@ -89,16 +73,11 @@
    8. Returning non-managed entities
    9. Handling inheritance
    10. Parameters
-
-***
-
 10. **Improving performance**
    1. Depth-based strategies
       1. Tuning fetch strategies
       2. Tuning update strategies
    2. Understanding Collection performance
-
-***
 
 References
 
