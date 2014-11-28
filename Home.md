@@ -5,7 +5,9 @@
 ### Reference Documentation
 
 
-1. Tutorial
+***
+
+1. **Tutorial**
    1. Part 1 - Mapping node properties
       1. Setup
       2. Mapping strategies
@@ -17,16 +19,22 @@
       2. Collections
       3. Managing bi-directional relationships
 
-2. Architecture
+***
+
+2. **Architecture**
    1. Overview
    2. Instance states
    3. Sessions
 
-3. Configuration
+***
+
+3. **Configuration**
    1. Programmatic configuration
    2. Obtaining a SessionFactory
 
-4. Persistent Classes
+***
+
+4. **Persistent Classes**
    1. A simple POJO example
       1. Implement a no-argument constructor
       2. Provide an identifier property (optional)
@@ -35,41 +43,42 @@
    2. Implementing inheritance
    3. Implementing equals() and hashCode()
 
-5. Basic Mapping
+5. **Basic Mapping**
    1. Strategies
       1. Simple
       2. Annotated
-      3. Identity
-      4. Properties
-      5. Many-to-one relationships
-      6. One-to-one relationships
-      7. Labels
-      8. Relationships with Properties
-   2. Types
+   2. Object Identity
+   3. Properties
+   4. Relationships
+      1. Many-to-one relationships
+      2. One-to-one relationships
+      3. Relationships with Properties
+   5. Labels
+   6. Types
       1. Entities and values
       2. Basic value types
       3. Custom value types
 
-6. Inheritance mapping
+6. **Inheritance mapping**
    1. Labels
-   2. Limitations
+   2. Limitations and workarounds
 
 7. Working with objects
    1. Object states
-   2. Saving objects
-   3. Loading an object
-   4. Flushing the Session
-   5. Transitive persistence
+   2. Loading objects
+   3. Saving objects
 
-8. Transactions and Concurrency
-   1. Session and transaction scopes
+***
+
+8. **Transactions and Concurrency**
+   1. Session and Transaction scopes
    2. Unit of work
    3. Long conversations
    4. Common issues
       1. Exception handling
       2. Transaction timeout
 
-9. CQL: The Cypher Query Language
+9. **CQL: The Cypher Query Language**
    1. Referring to identifiers
    2. Aggregate functions
    3. Polymorphic queries
@@ -81,11 +90,15 @@
    9. Handling inheritance
    10. Parameters
 
-10. Improving performance
+***
+
+10. **Improving performance**
    1. Depth-based strategies
       1. Tuning fetch strategies
       2. Tuning update strategies
    2. Understanding Collection performance
+
+***
 
 References
 
