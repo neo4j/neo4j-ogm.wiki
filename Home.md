@@ -34,12 +34,12 @@
    1. [[Strategies]]
       1. [[Simple]]
       2. [[Annotated]]
-   2. [[Object Identity
+   2. [[Object Identity]]
    3. [[Properties]]
    4. [[Relationships]]
       1. [[Many-to-one relationships]]
       2. [[One-to-one relationships]]
-      3. [[Relationships with Properties
+      3. [[Relationships with Properties]]
    5. [[Labels]]
    6. [[Types]]
       1. [[Entities and values]]
