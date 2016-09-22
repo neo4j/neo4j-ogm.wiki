@@ -30,7 +30,7 @@ This two config entries register the filter that will add the right header for y
 
 ##Contributors
 
-* Create a feature branch (core contributors) or fork. Branch names should be lowercase, and may link to a GitHub issue. For example `feature/issue-322`. 
+* Create a feature branch (core team) or fork (outside contributions are most welcome). Branch names should be lowercase, and may link to a GitHub issue. For example `feature/issue-322`. 
 * When you're happy submit a pull request to start the merge process. 
 
 ##Reviewers
