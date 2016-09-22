@@ -43,7 +43,7 @@ Code Reviews serve the following purposes:
 
 If conducting a review will support any of the above goals, it is valuable, otherwise there is needless ceremony can be avoided. Core contributors may submit simple bug-fixes and config changes directly. 
 
-The review process is as follows: 
+####The review process is as follows: 
 
 * Leave feedback or questions. Repeat as many times as necessary. 
 * Merge the feature branch or fork. Ensure to squash multiple commits into a single one, with meaningful comment. 
