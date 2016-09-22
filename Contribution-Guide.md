@@ -49,4 +49,8 @@ If conducting a review will support any of the above goals, it is valuable, othe
 * Merge the feature branch or fork. Ensure to squash multiple commits into a single one, with meaningful comment. 
 * Delete the feature branch. 
 
+## Branches
+
+* Current, bleeding edge development occurs on master. Upon release a new micro, minor or major branch is created. 
+* Maintenance branches are labeled with semantic versions, with an 'x' in place of the micro version. Example: 1.1.x or 2.0.x. Upon release these are tagged with the hard version number. 
 
