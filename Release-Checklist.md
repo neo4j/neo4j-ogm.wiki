@@ -1,4 +1,4 @@
-- Verify changes.txt, update version being released
+- Verify changes.txt, update version being released in changes.txt
 - Authorized person (Lasse) releases. 
 - Once the release process is complete, tag the release
 - Wait for new version artifacts to become available in <a href="http://search.maven.org/">Maven Central</a>, verify <a href="http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.neo4j%22%20AND%20a%3A%22neo4j-ogm-core%22">here</a>.
