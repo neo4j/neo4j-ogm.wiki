@@ -26,14 +26,14 @@ git config filter.ogmheader.clean '`git rev-parse --git-dir`./Copyright-Header.t
 
 This two config entries register the filter that will add the right header for you.
 
-##Feature Development
+## Feature Development
 
-##Contributors
+## Contributors
 
 * Create a feature branch (core team) or fork (outside contributions are most welcome). Branch names should be lowercase, and may link to a GitHub issue. For example `feature/issue-322`. 
 * When you're happy submit a pull request to start the merge process. 
 
-##Reviewers
+## Reviewers
 
 Code Reviews serve the following purposes: 
 
@@ -43,7 +43,7 @@ Code Reviews serve the following purposes:
 
 If conducting a review will support any of the above goals, it is valuable, otherwise unnecessary ceremony can be avoided. Core contributors may submit simple bug-fixes and config changes directly. 
 
-####The review process is as follows: 
+#### The review process is as follows: 
 
 * Leave feedback or questions. Repeat as many times as necessary. 
 * Merge the feature branch or fork. Ensure to squash multiple commits into a single one, with meaningful comment. 
