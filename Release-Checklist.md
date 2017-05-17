@@ -1,6 +1,6 @@
 - [ ] Verify changes.txt, update version being released in changes.txt
 - [ ] Don't need to change the versions in the POMs, they are automatically updated to release by the build. 
-- [ ] Authorized person (Lasse) releases. 
+- [ ] Authorized person (Lasse) releases. Specify branch and version to be released
 - [ ] Wait for new version artifacts to become available in <a href="http://search.maven.org/">Maven Central</a>, verify <a href="http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.neo4j%22%20AND%20a%3A%22neo4j-ogm-core%22">here</a> (takes a few hours).
 - [ ] Once the release process is complete, tag the release (named **v**x.x.x)
 - [ ] Create the Github release, associating it with the created tag
