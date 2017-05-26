@@ -5,7 +5,12 @@
 - [ ] Once the release process is complete, tag the release (named **v**x.x.x)
 - [ ] Create the Github release, associating it with the created tag
 - [ ] Update sample applications <a href="https://github.com/neo4j-examples/sdn4-university">SDN University</a>  and <a href="https://github.com/neo4j-examples/neo4j-ogm-university">OGM University</a> to use new OGM version. (check the different branches) 
-- [ ] Verify that SDN builds correctly against new the new version of OGM in Maven Central, then update OGM sub-module POMS on any respective branches (micro, minor or major) to declare a new version. Also update OGM README with new versions.
+- [ ] Verify that SDN builds correctly against new the new version of OGM in Maven Central
+- [ ] Update OGM sub-module POMS on any respective branches (micro, minor or major) to declare a new version. 
+```
+mvn versions:set -DgenerateBackupPoms=false -DnewVersion=X.Y.Z-SNAPSHOT
+``` 
+Also update OGM README with new versions.
 - [ ] When the TeamCity build is done, collaborate with the authorized person (Lasse) to get the new snapshot version published at https://m2.neo4j.org/content/repositories/snapshots/org/neo4j/neo4j-ogm-core/
 - [ ] Update SDN poms to use the new OGM snapshot if required
 - [ ] Update the [issue templates](https://github.com/neo4j-examples/neo4j-sdn-ogm-issue-report-template)
