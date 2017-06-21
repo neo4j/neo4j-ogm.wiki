@@ -12,8 +12,8 @@ git tag -a vX.Y.Z -m "Released as vX.Y.Z"
 - [ ] Update OGM sub-module POMS on any respective branches (micro, minor or major) to declare a new version. 
 ```
 mvn versions:set -DgenerateBackupPoms=false -DnewVersion=X.Y.Z-SNAPSHOT
-``` 
-Also update OGM README with new versions.
+```
+Use commit message "Update version to X.Y.Z-SNAPSHOT". Also update OGM README with new versions.
 - [ ] When the TeamCity build is done, collaborate with the authorized person (Lasse) to get the new snapshot version published at https://m2.neo4j.org/content/repositories/snapshots/org/neo4j/neo4j-ogm-core/
 - [ ] Update SDN poms to use the new OGM snapshot if required
 - [ ] Update the [issue templates](https://github.com/neo4j-examples/neo4j-sdn-ogm-issue-report-template)
