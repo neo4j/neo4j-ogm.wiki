@@ -7,7 +7,7 @@
 git tag -a vX.Y.Z -m "Released as vX.Y.Z"
 ```
 - [ ] Create the Github release, associating it with the created tag
-- [ ] Update sample applications <a href="https://github.com/neo4j-examples/sdn4-university">SDN University</a>  and <a href="https://github.com/neo4j-examples/neo4j-ogm-university">OGM University</a> to use new OGM version. (check the different branches) 
+- [ ] Update sample applications <a href="https://github.com/neo4j-examples/sdn-university">SDN University</a>  and <a href="https://github.com/neo4j-examples/neo4j-ogm-university">OGM University</a> to use new OGM version. (check the different branches) 
 - [ ] Verify that SDN builds correctly against new the new version of OGM in Maven Central
 - [ ] Update OGM sub-module POMS on any respective branches (micro, minor or major) to declare a new version. 
 ```
