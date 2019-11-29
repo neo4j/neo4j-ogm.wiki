@@ -1,15 +1,4 @@
 # Neo4j-OGM
 
-## Tutorial & Reference Guide 
-
-Tutorial and reference guide are available <a href="https://neo4j.com/docs/ogm-manual/current/">here</a>.
-
-## Contribution Guide
-
-[[Contribution Guide]]
-
-## Release Checklist
-
-[[Release Checklist]]
-
+Welcome to the Neo4j-OGM wiki. You'll find some tutorial & Reference Guide in the official Neo4j-OGM manual: <a href="https://neo4j.com/docs/ogm-manual/current/">Neo4j-OGM</a>.
 
