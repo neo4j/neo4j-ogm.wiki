@@ -29,7 +29,7 @@ The starter offers integration with Spring Boot health for both 1.7.x and 4.0.0 
 
 ## All supported versions
 
-Please note that we do test and support actually more combinations, especially of Neo4j-OGM, the Bolt driver and the database itself:
+Those are all supported combinations:
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
@@ -43,6 +43,8 @@ Please note that we do test and support actually more combinations, especially o
 * <sup>2</sup> No longer actively developed.
 * <sup>3</sup> No longer actively developed or supported.
 * <sup>4</sup> Embedded
+
+Please note that we do test and support actually more combinations, especially of Neo4j-OGM, the Bolt driver and the database itself.
 
 OGM 3.2.x is API compatible with Spring Data Neo4j 5.1 (_Lovelace_) and can serve as a drop in by setting `<neo4j-ogm.version>3.2.x</version.properties>` in the build description of your Spring Boot application
 
