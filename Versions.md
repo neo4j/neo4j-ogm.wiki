@@ -6,11 +6,9 @@ This gives a lot of potential to mix versions that don't work well together or n
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.3                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0<sup>1</sup>                      |
+| 3.2.7                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0                      |
 | 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.6.x                       | 3.3.x                                       |
-
-* <sup>1</sup> Preliminary
 
 ## Using the Neo4j Java Driver Spring Boot starter
 
