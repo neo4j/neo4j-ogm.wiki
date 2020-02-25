@@ -6,7 +6,7 @@ This gives a lot of potential to mix versions that don't work well together or n
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.8                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0                      |
+| 3.2.9                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0                      |
 | 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.6.x                       | 3.3.x                                       |
 
@@ -31,7 +31,7 @@ Those are all supported combinations:
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.3                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0<sup>1</sup>        |
+| 3.2.x                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0<sup>1</sup>        |
 | 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.6.x, 1.7.x                | 3.2.x, 3.3.x, 3.4.x, 3.5.x                  |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.5.x, 1.6.x                | 3.0.x, 3.1.x, 3.2.x, 3.3.x, 3.4.x           |
 | 2.1.x<sup>3</sup>     | 4.2.x (_Ingalls_)  | 1.5.x       | 1.2.3                       | 2.3.x<sup>4</sup>, 3.0.x, 3.1.x             |
@@ -54,3 +54,13 @@ But bare in mind that you bind yourself with the database version very closely n
 For example, if you started a Spring Boot application based on OGM embedded 2.1.x and database 3.1, you cannot simply exchange the database dependencies or OGM dependencies to go to something higher than database 3.1, as the mentioned components are inter dependend.
 
 If you really want to run an embedded database in production, you should consider providing the database bean yourself and explicitly open the embedded databases bolt port and use the OGM bolt transport.
+
+## Spring and Spring Boot versions
+
+Not supported or maintained by us but relevant to our users as well, the general Spring Framework support matrix:
+
+https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions#supported-versions
+
+and the corresponding Spring Boot matrix:
+
+https://github.com/spring-projects/spring-boot/wiki/Supported-Versions
