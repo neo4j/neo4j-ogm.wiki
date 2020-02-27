@@ -55,7 +55,7 @@ For example, if you started a Spring Boot application based on OGM embedded 2.1.
 
 If you really want to run an embedded database in production, you should consider providing the database bean yourself and explicitly open the embedded databases bolt port and use the OGM bolt transport.
 
-## Spring and Spring Boot versions
+## Spring, Spring Boot and Spring Data versions
 
 Not supported or maintained by us but relevant to our users as well, the general Spring Framework support matrix:
 
@@ -64,3 +64,7 @@ https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versio
 and the corresponding Spring Boot matrix:
 
 https://github.com/spring-projects/spring-boot/wiki/Supported-Versions
+
+Also for your convenience, the release trains of all Spring Data projects:
+
+https://github.com/spring-projects/spring-data-commons/wiki
