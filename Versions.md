@@ -21,6 +21,7 @@ You might combine the following versions:
 | neo4j-java-driver-spring-boot-starter | Spring Boot | Neo4j Java Driver | Neo4j-OGM         |
 |---------------------------------------|-------------|-------------------|-------------------|
 | 4.0.1.x                               | 2.2.x       | >=4.0.1           | >=3.2.3           |
+| 4.0.0.x                               | 2.2.x       | >=4.0.0           | >=3.2.3           |
 | 1.7.5.1                               | 2.1.x       | 1.7.x             | 3.1.x             |
 
 The starter offers integration with Spring Boot health for both 1.7.x and 4.0.0 drivers and Micrometer integration for 4.0.0 drivers.
