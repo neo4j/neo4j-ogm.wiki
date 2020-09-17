@@ -6,8 +6,9 @@ This gives a lot of potential to mix versions that don't work well together or n
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.11                | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0                      |
-| 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
+| 3.2.16                | 5.3.x (_Neumann_)  | 2.3.x       | >=4.0.0                     | 3.5.x, 4.0, 4.1                             |
+| 3.2.16                | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0, 4.1                             |
+| 3.1.22                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.6.x                       | 3.3.x                                       |
 
 ## Using the Neo4j Java Driver Spring Boot starter
@@ -20,6 +21,8 @@ You might combine the following versions:
 
 | neo4j-java-driver-spring-boot-starter | Spring Boot | Neo4j Java Driver | Neo4j-OGM         |
 |---------------------------------------|-------------|-------------------|-------------------|
+| 4.1.1.x                               | 2.3.x       | >=4.1.1           | >=3.2.3           |
+| 4.0.3.x                               | 2.3.x       | >=4.0.1           | >=3.2.3           |
 | 4.0.1.x                               | 2.2.x       | >=4.0.1           | >=3.2.3           |
 | 4.0.0.x                               | 2.2.x       | >=4.0.0           | >=3.2.3           |
 | 1.7.5.1                               | 2.1.x       | 1.7.x             | 3.1.x             |
@@ -32,13 +35,14 @@ Those are all supported combinations:
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.x                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0<sup>1</sup>        |
+| 3.2.x                 | 5.3.x (_Neumann_)  | 2.3.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>   |
+| 3.2.x                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>   |
 | 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.6.x, 1.7.x                | 3.2.x, 3.3.x, 3.4.x, 3.5.x                  |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.5.x, 1.6.x                | 3.0.x, 3.1.x, 3.2.x, 3.3.x, 3.4.x           |
 | 2.1.x<sup>3</sup>     | 4.2.x (_Ingalls_)  | 1.5.x       | 1.2.3                       | 2.3.x<sup>4</sup>, 3.0.x, 3.1.x             |
 | 2.0.x<sup>3</sup>     | 4.1.x (_Hopper_)   | 1.4.x       | 1.0.6                       | 2.3.x<sup>4</sup>, 3.0.x                    |
 
-* <sup>1</sup> Preliminary
+* <sup>1</sup> Only with 4.1 Neo4j Java Driver
 * <sup>2</sup> No longer actively developed.
 * <sup>3</sup> No longer actively developed or supported.
 * <sup>4</sup> Embedded
@@ -48,6 +52,8 @@ Please note that we do test and support actually more combinations, especially o
 OGM 3.2.x is API compatible with Spring Data Neo4j 5.1 (_Lovelace_) and can serve as a drop in by setting `<neo4j-ogm.version>3.2.x</version.properties>` in the build description of your Spring Boot application
 
 ## The case of Neo4j-OGM embedded
+
+**_IMPORTANT_**: Starting Neo4j embedded from OGM and using embedded API is only supported up and including to Neo4j 3.5. If you need an embedded 4.0 database in your application, create it as a standard bean and open up a local bolt socket connection using our Neo4j Java Driver against it.
 
 Neo4j-OGM offers the embedded mode and starts an embedded instance for you.
 This is comfortable during development and also in deployment. 
