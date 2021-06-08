@@ -11,9 +11,6 @@ This gives a lot of potential to mix versions that don't work well together or n
 | 3.1.22                | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.6.x                       | 3.3.x                                       |
 
-
-**IMPORTANT**: If you are planning to use Neo4j-OGM with the upcoming Neo4j 4.3 database over Bolt and plan to continue using our AutoIndexManager, make sure you are using Neo4j-OGM **>= 3.2.24**.
-
 ## Using the Neo4j Java Driver Spring Boot starter
 
 We offer the [neo4j-java-driver-spring-boot-starter](https://github.com/neo4j/neo4j-java-driver-spring-boot-starter). 
@@ -38,8 +35,8 @@ Those are all supported combinations:
 
 | Neo4j-OGM             | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
 |-----------------------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.x                 | 5.3.x (_Neumann_)  | 2.3.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>   |
-| 3.2.x                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>   |
+| 3.2.x                 | 5.3.x (_Neumann_)  | 2.3.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>5</sup>   |
+| 3.2.x                 | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>5</sup>   |
 | 3.1.x                 | 5.1.x (_Lovelace_) | 2.1.x       | 1.6.x, 1.7.x                | 3.2.x, 3.3.x, 3.4.x, 3.5.x                  |
 | 3.0.x<sup>2</sup>     | 5.0.x (_Kay_)      | 2.0.x       | 1.5.x, 1.6.x                | 3.0.x, 3.1.x, 3.2.x, 3.3.x, 3.4.x           |
 | 2.1.x<sup>3</sup>     | 4.2.x (_Ingalls_)  | 1.5.x       | 1.2.3                       | 2.3.x<sup>4</sup>, 3.0.x, 3.1.x             |
@@ -49,10 +46,15 @@ Those are all supported combinations:
 * <sup>2</sup> No longer actively developed.
 * <sup>3</sup> No longer actively developed or supported.
 * <sup>4</sup> Embedded
+* <sup>5</sup> Neo4j-OGM 3.2.24+ only
 
 Please note that we do test and support actually more combinations, especially of Neo4j-OGM, the Bolt driver and the database itself.
 
 OGM 3.2.x is API compatible with Spring Data Neo4j 5.1 (_Lovelace_) and can serve as a drop in by setting `<neo4j-ogm.version>3.2.x</version.properties>` in the build description of your Spring Boot application
+
+
+**_IMPORTANT_**: If you are planning to use Neo4j-OGM with the upcoming Neo4j 4.3 database over Bolt and plan to continue using our AutoIndexManager, make sure you are using Neo4j-OGM **>= 3.2.24**.
+
 
 ## The case of Neo4j-OGM embedded
 
