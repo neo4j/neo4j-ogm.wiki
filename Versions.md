@@ -1,6 +1,4 @@
-# All versions
-
-Those are all combinations:
+# All current and previous versions
 
 | Neo4j-OGM| Neo4j Java Driver           | Neo4j                                       |
 |----------|-----------------------------|---------------------------------------------|
