@@ -1,5 +1,7 @@
 # All current and previous versions
 
+See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started:versions) for more details.
+
 | Neo4j-OGM| Neo4j Java Driver           | Neo4j                                       |
 |----------|-----------------------------|---------------------------------------------|
 | Supported versions|||
