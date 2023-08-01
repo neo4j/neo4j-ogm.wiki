@@ -5,9 +5,10 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 | Neo4j-OGM| Neo4j Java Driver           | Neo4j                                       |
 |----------|-----------------------------|---------------------------------------------|
 | Supported versions|||
-| 4.0.x    | >=5.0.0                     | 4.4.x<sup>4</sup>, 5.x
-| 3.2.x+   | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>3</sup>, 4.4 <sup>3</sup> |
+| 4.0.x    | >=5.0.0                     | 4.4.x<sup>4</sup>, 5.x                      |
+| 3.3.x.   | >=4.4.12                    | 3.5.x, 4.4.x                                | 
 | No further development or support|||
+| 3.2.x+   | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>3</sup>, 4.4 <sup>3</sup> |
 | 3.1.x    | 1.6.x, 1.7.x                | 3.2.x, 3.3.x, 3.4.x, 3.5.x                  |
 | 3.0.x    | 1.5.x, 1.6.x                | 3.0.x, 3.1.x, 3.2.x, 3.3.x, 3.4.x           |
 | 2.1.x    | 1.2.3                       | 2.3.x<sup>2</sup>, 3.0.x, 3.1.x             |
