@@ -5,7 +5,7 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 | Neo4j-OGM| Neo4j Java Driver           | Neo4j                                       |
 |----------|-----------------------------|---------------------------------------------|
 | Supported versions|||
-| 4.0.x    | >=5.0.0                     | 4.4.x<sup>4</sup>, 5.x                      |
+| 4.x      | >=5.0.0                     | 4.4.x<sup>4</sup>, 5.x                      |
 | 3.3.x.   | >=4.4.12                    | 3.5.x, 4.4.x                                | 
 | No further development or support|||
 | 3.2.x+   | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>3</sup>, 4.4 <sup>3</sup> |
@@ -21,37 +21,14 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 
 OGM 3.2.x is API compatible with Spring Data Neo4j 5.1 (_Lovelace_) and can serve as a drop in by setting `<neo4j-ogm.version>3.2.x</version.properties>` in the build description of your Spring Boot application
 
-## Using the Neo4j Java Driver Spring Boot starter
+## The Neo4j Java Driver Spring Boot starter
 
-We offer the [neo4j-java-driver-spring-boot-starter](https://github.com/neo4j/neo4j-java-driver-spring-boot-starter). 
-This Spring Boot module offers all the properties of the Java / Bolt driver and exposes an instance of the driver as a bean explicitly, without enforcing OGM onto your application.
-It is however compatible with OGM.
-
-You might combine the following versions:
-
-| neo4j-java-driver-spring-boot-starter | Spring Boot | Neo4j Java Driver | Neo4j-OGM         |
-|---------------------------------------|-------------|-------------------|-------------------|
-| 4.1.1.x                               | 2.3.x       | >=4.1.1           | >=3.2.3           |
-| 4.0.3.x                               | 2.3.x       | >=4.0.1           | >=3.2.3           |
-| 4.0.1.x                               | 2.2.x       | >=4.0.1           | >=3.2.3           |
-| 4.0.0.x                               | 2.2.x       | >=4.0.0           | >=3.2.3           |
-| 1.7.5.1                               | 2.1.x       | 1.7.x             | 3.1.x             |
-
-The starter offers integration with Spring Boot health for both 1.7.x and 4.0.0 drivers and Micrometer integration for 4.0.0 drivers.
+The [neo4j-java-driver-spring-boot-starter](https://github.com/neo4j/neo4j-java-driver-spring-boot-starter) is superseded by the automatic configuration in Spring Boot 2.4. Spring Boot 2.4 includes the same means of configuring a standalone Neo4j Driver instance, including the same health checks.
 
 ## Spring Data Neo4j
-Neo4j-OGM does the main work for [Spring Data Neo4j (SDN)](https://github.com/spring-projects/spring-data-neo4j/) up to and including version 5.3. Since version 6.0 of SDN there is no dependency to Neo4j-OGM anymore.
-Please note that the all SDN 5.x and previous versions are out of support.
-For the archive, the following versions were bundled together:
+Neo4j-OGM does the main work for [Spring Data Neo4j (SDN)](https://github.com/spring-projects/spring-data-neo4j/) up to and including version 5.3. Since version 6.0 of SDN there is no dependency to Neo4j-OGM anymore, *SDN 6 and higher is a _different_ product than SDN <= 5.3*
 
-### Recommended versions
-
-| Neo4j-OGM | Spring Data Neo4j  | Spring Boot | Neo4j Java Driver           | Neo4j                                       |
-|-----------|--------------------|-------------|-----------------------------|---------------------------------------------|
-| 3.2.24+   | 5.3.x (_Neumann_)  | 2.3.x       | >=4.0.0                     | 3.5.x, 4.0, 4.1, 4.2, 4.3, 4.4              |
-| 3.2.24+   | 5.2.x (_Moore_)    | 2.2.x       | >=4.0.0                     | 3.5.x, 4.0, 4.1, 4.2, 4.3, 4.4              |
-| 3.1.22    | 5.1.x (_Lovelace_) | 2.1.x       | 1.7.x                       | 3.4.x                                       |
-| 3.0.x     | 5.0.x (_Kay_)      | 2.0.x       | 1.6.x                       | 3.3.x                                       |
+We offer an official, supported fork or branch of SDN 5.3, [neo4j-ogm-spring](https://github.com/neo4j/neo4j-ogm-spring) that you can use to use Neo4j-OGM and Spring Data 5 within modern versions of Spring Boot: It uses the latest Neo4j-OGM 4.0.x, based on the 4.4 Neo4j-Java-Driver and thus is compatible with Neo4j 5.x.
 
 ## The case of Neo4j-OGM embedded
 
