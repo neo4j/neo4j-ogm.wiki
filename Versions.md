@@ -20,6 +20,9 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 * <sup>3</sup> Neo4j-OGM 3.2.24+ only
 * <sup>4</sup> Technical working but not officially supported
 
+Neo4j-OGM 3.2.x and 3.3.x run on JDK 8, 11 and 17.
+Neo4j-OGM 4.x requires JDK 17 as the Bolt Driver for Java from Neo4j requires JDK 17, too.
+
 OGM 3.2.x is API compatible with Spring Data Neo4j 5.1 (_Lovelace_) and can serve as a drop in by setting `<neo4j-ogm.version>3.2.x</version.properties>` in the build description of your Spring Boot application
 
 ## The Neo4j Java Driver Spring Boot starter
