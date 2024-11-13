@@ -5,7 +5,7 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 | Neo4j-OGM| Neo4j Java Driver           | Neo4j                                       |
 |----------|-----------------------------|---------------------------------------------|
 | Supported versions|||
-| 4.x      | >=5.0.0                     | 4.4.x<sup>4</sup>, 5.x                      |
+| 4.x      | >=5.0.0                     | 4.4.x, 5.x                      |
 | 3.3.x.   | >=4.4.12                    | 3.5.x, 4.4.x                                | 
 | Only bugfixes|||
 | 3.2.x+   | >=4.0.0                     | 3.3.x, 3.4.x, 3.5.x, 4.0, 4.1<sup>1</sup>, 4.2<sup>1</sup>, 4.3 <sup>3</sup>, 4.4 <sup>3</sup> |
@@ -18,7 +18,6 @@ See also [docs](https://neo4j.com/developer/neo4j-ogm/#reference:getting-started
 * <sup>1</sup> Only with 4.1 Neo4j Java Driver
 * <sup>2</sup> Embedded
 * <sup>3</sup> Neo4j-OGM 3.2.24+ only
-* <sup>4</sup> Technical working but not officially supported
 
 Neo4j-OGM 3.2.x and 3.3.x run on JDK 8, 11 and 17.
 Neo4j-OGM 4.x requires JDK 17 as the Bolt Driver for Java from Neo4j requires JDK 17, too.
